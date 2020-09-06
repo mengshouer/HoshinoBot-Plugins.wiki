@@ -9,25 +9,37 @@ PS：所有功能均只在了windows上测试过(懒得弄Linux
 大概就是#------RSS------开头和结尾的部分，还有在MODULES_ON里加上modules文件夹内的rss文件夹的名字
 
 # Custom
-### 不需要使用到的文件自行删掉(<br>
-- **antiQQMINIAPP.py
+### 里面插件大部分可使用HoshinoBot自带的插件启用禁用开关控制，不需要使用到的文件也可以自行删掉(<br>
+- antiQQMINIAPP.py(Server name : antiMINIAPP)
 
-  > 解析B站的小程序
+  > 解析B站的小程序，好像xml格式的无法解析(就是直接PCQQ转发的东西
 
-- **music.py
+- music.py(没弄开关)
 
   > QQ音乐点歌，抄的[MyNoneBot](https://github.com/abc1763613206/MyNoneBot)
 
-- **manage_group.py
+- manage_group.py(没弄开关)
 
   > 群管理，查看群列表和退群，具体使用看group -h
 
-- **nbnhhsh.py
+- nbnhhsh.py(Server name : nbnhhsh)
 
   > [能不能好好说话](https://lab.magiconch.com/nbnhhsh/)，常用网络用语缩写释义
 
   > 使用'sx', '缩写', 'zy', '转义', 'nhnhhsh'其中一个前缀加上需要转义的内容，或直接@bot输入需要转义的内容
 
-- **custom_chat.py
+- restart.py(Server name : restart)
+
+  > 命令控制重启或更新HoshinoBot，@bot输入 重启或reboot 来重启 输入 更新或update 来更新，更新有冲突的话就只重启 
+
+- RandomImg.py(Server name : img)
+
+  > 随机发送指定目录下的随机一张图片，具体目录需要手动修改RandomImg.py文件
+
+- custom_chat.py(Server name : custom_chat)
 
   > 一些自定义回复
+
+- atall.py(Server name : atall)
+
+  > 让群员使用bot来@全体成员，前提bot得有管理员(叫人用），只要前缀为"@全员"就触发，默认关闭
