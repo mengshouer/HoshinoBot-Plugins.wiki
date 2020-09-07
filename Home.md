@@ -19,7 +19,7 @@ PS：所有功能均只在了windows上测试过(懒得弄Linux
 
   > QQ音乐点歌，抄的[MyNoneBot](https://github.com/abc1763613206/MyNoneBot)
 
-- manage_group.py(没弄开关)
+- manage_group.py(没开关)
 
   > 群管理，查看群列表和退群，具体使用看group -h
 
@@ -32,6 +32,10 @@ PS：所有功能均只在了windows上测试过(懒得弄Linux
 - restart.py(Server name : restart)
 
   > 命令控制重启或更新HoshinoBot，@bot输入 重启或reboot 来重启 输入 更新或update 来更新，更新有冲突的话就只重启 
+
+- status_info.py(没开关)
+
+  > 查看系统当前的存储、内存、CPU，具体使用看status -h
 
 - RandomImg.py(Server name : img)
 
