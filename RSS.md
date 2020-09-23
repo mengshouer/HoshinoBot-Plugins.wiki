@@ -31,7 +31,7 @@ add test /twitter/user/xxx 0 0 1 10
 
 如果群组添加的订阅名或者订阅地址已经存在于后台，会只添加进订阅群，不修改其他参数
 
-# 私聊机器人管理使用，大部分和[ELF_RSS WIKI]（https://github.com/Quan666/ELF_RSS/wiki）一致
+# 私聊机器人管理使用，大部分和[ELF_RSS-WIKI]（https://github.com/Quan666/ELF_RSS/wiki）一致
 
 ### 添加订阅
 
