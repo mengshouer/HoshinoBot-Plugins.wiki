@@ -18,7 +18,7 @@ PS：所有功能均只在了windows上测试过(懒得弄Linux
 
 - music.py(没弄开关)
 
-  > QQ音乐点歌，抄的[MyNoneBot](https://github.com/abc1763613206/MyNoneBot)
+  > QQ音乐点歌，抄的[MyNoneBot](https://github.com/abc1763613206/MyNoneBot)，目前使用CQ:music点的音乐无法播放，有空再改
 
 - manage_group.py(没开关)
 
