@@ -1,6 +1,23 @@
 Welcome to the HoshinoBot-Plugins wiki!
 
-PS：所有功能均只在了windows上测试过(懒得弄Linux
+PS：所有功能均只在了windows上测试过(Linux自求多福.jpg
+下面是目录结构示意图:
+
+```
+  
+    HoshinoBot
+      └── hoshino
+      |        ├── config(PS:config_example)
+      |        ├── util
+      |        ├── modules
+      |        |      ├── custom
+      |        |      ├── rss
+      |        |      └── ......   
+      |        └── ......         
+      |
+      ├── run.py
+      └── ......
+```
 
 # 动态添加、修改、删除RSS功能
 移植自[ELF_RSS](https://github.com/Quan666/ELF_RSS)，改为组控，[具体使用说明](https://github.com/mengshouer/HoshinoBot-Plugins/wiki/RSS)查看右侧目录的RSS<br>
