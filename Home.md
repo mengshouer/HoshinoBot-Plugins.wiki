@@ -1,6 +1,7 @@
 Welcome to the HoshinoBot-Plugins wiki!
 
 PS：所有功能均只在了windows上测试过(Linux自求多福.jpg
+
 下面是目录结构示意图:
 
 ```
