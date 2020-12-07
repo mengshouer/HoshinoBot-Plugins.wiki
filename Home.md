@@ -5,10 +5,9 @@ PS：所有功能均只在了windows上测试过(懒得弄Linux
 # 动态添加、修改、删除RSS功能
 移植自[ELF_RSS](https://github.com/Quan666/ELF_RSS)，改为组控，[具体使用说明](https://github.com/mengshouer/HoshinoBot-Plugins/wiki/RSS)查看右侧目录的RSS<br>
 将RSS文件夹直接复制到HoshinoBot的modules文件夹内<br>
-使用需修改config文件夹内的__bot__.py<br>
-将config_example的实例配置文件内的有关RSS的内容复制到自己的正在使用的实例配置文件中<br>
-大概就是#------RSS------开头和结尾的部分，还有在MODULES_ON里加上modules文件夹内的rss文件夹的名字<br>
-注意可能随时更新config_example添加配置(更新时得看一眼config有无改动
+在 `config/__bot__.py`的模块列表里加入 `rss` (MODULES_ON里加上modules文件夹内的rss文件夹的名字)<br>
+配置文件在modules\rss\RSSHub文件夹内的__config__.py，参数自行修改<br>
+注意可能随时更新__config__.py添加配置(更新时得看一眼config有无改动
 
 # Custom
 ### 里面插件大部分可使用HoshinoBot自带的插件启用禁用开关控制，不需要使用到的文件也可以自行删掉(<br>
