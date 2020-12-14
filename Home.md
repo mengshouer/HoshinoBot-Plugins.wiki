@@ -33,10 +33,6 @@ PS：所有功能均只在了windows上测试过(Linux自求多福.jpg
 
   > 解析B站的小程序，好像xml格式的无法解析，获取不到完整信息(就是直接PCQQ转发的东西
 
-- music.py(没弄开关)
-
-  > QQ音乐点歌，抄的[MyNoneBot](https://github.com/abc1763613206/MyNoneBot)，目前使用CQ:music点的音乐无法播放，有空再改
-
 - manage_group.py(没开关)
 
   > 群管理，查看群列表和退群，具体使用看group -h
