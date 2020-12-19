@@ -29,7 +29,7 @@ PS：所有功能均只在了windows上测试过(Linux自求多福.jpg
 
 # Custom
 ### 里面插件大部分可使用HoshinoBot自带的插件启用禁用开关控制，不需要使用到的文件也可以自行删掉(<br>
-- antiQQMINIAPP.py(Server name : antiMINIAPP)
+- analysis_bilibili.py(Server name : analysis_bilibili)
 
   > 解析B站的小程序，好像xml格式的无法解析，获取不到完整信息(就是直接PCQQ转发的东西
 
