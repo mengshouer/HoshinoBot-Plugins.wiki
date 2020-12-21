@@ -41,6 +41,8 @@ add test /twitter/user/xxx 0 0 1 10
 
 向机器人发送 
 ```python
+add test /twitter/user/xxx  #最短订阅输入，订阅到发送者QQ上
+
 add test /twitter/user/xxx 123456,23445 -1 5 1 0 0
 
 # 以下为注释
