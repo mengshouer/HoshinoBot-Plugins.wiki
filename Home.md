@@ -41,7 +41,7 @@ PS：所有功能均只在了windows上测试过(Linux自求多福.jpg
 
   > [能不能好好说话](https://lab.magiconch.com/nbnhhsh/)，常用网络用语缩写释义
 
-  > 使用'sx', '缩写', 'zy', '转义', 'nhnhhsh'其中一个前缀加上需要转义的内容，或直接@bot输入需要转义的内容
+  > 使用'sx', '缩写', 'zy', '转义', 'nhnhhsh'其中一个前缀加上需要转义的内容，群聊私聊都可用
 
 - restart.py(Server name : restart)
 
