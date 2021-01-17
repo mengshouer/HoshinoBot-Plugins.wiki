@@ -37,7 +37,7 @@ PS：所有功能均只在了windows上测试过(Linux自求多福.jpg
 
   > 群管理，查看群列表和退群，具体使用看group -h
 
-- nbnhhsh.py(Server name : nbnhhsh)
+- nbnhhsh.py(没开关)
 
   > [能不能好好说话](https://lab.magiconch.com/nbnhhsh/)，常用网络用语缩写释义
 
