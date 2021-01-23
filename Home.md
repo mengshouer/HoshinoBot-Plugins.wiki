@@ -27,6 +27,12 @@ PS：所有功能均只在了windows上测试过(Linux自求多福.jpg
 配置文件在modules\rss\RSSHub文件夹内的__config__.py，参数自行修改<br>
 注意可能随时更新__config__.py添加配置(更新时得看一眼config有无改动
 
+# 自定义回复功能
+### 使用方法：<br>
+添加自定义回复："addCR test|||123"，添加了一个test的自定义回复，回复的值为123，如果本身自定义存在的话为覆盖回复的值<br>
+删除自定义回复: "delCR test" 删除了一个test的自定义回复，无法撤回<br>
+自定义回复数据文件：在你运行Bot的目录下，可以手动修改(建议去json格式化后修改)。
+
 # Custom
 ### 里面插件大部分可使用HoshinoBot自带的插件启用禁用开关控制，不需要使用到的文件也可以自行删掉(<br>
 - analysis_bilibili.py(Server name : analysis_bilibili)
