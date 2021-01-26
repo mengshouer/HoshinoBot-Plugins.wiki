@@ -2,6 +2,9 @@ Welcome to the HoshinoBot-Plugins wiki!
 
 PS：所有功能均只在了windows上测试过(Linux自求多福.jpg
 
+添加的插件都需要自行在 `config/__bot__.py`的模块列表里加入相应的插件名<br>
+如果是直接clone仓库的话，添加你克隆完后的文件夹名字应该就行了吧(大概
+
 下面是目录结构示意图:
 
 ```
@@ -13,6 +16,7 @@ PS：所有功能均只在了windows上测试过(Linux自求多福.jpg
       |        ├── modules
       |        |      ├── custom
       |        |      ├── rss
+      |        |      ├── custom_reply
       |        |      └── ......   
       |        └── ......         
       |
