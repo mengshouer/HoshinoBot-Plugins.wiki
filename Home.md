@@ -41,31 +41,27 @@ PS：所有功能均只在了windows上测试过(Linux自求多福.jpg
 
   > 解析B站的小程序，好像xml格式的无法解析，获取不到完整信息(就是直接PCQQ转发的东西
 
-- manage_group.py(没开关)
-
-  > 群管理，查看群列表和退群，具体使用看group -h
-
 - nbnhhsh.py(没开关)
 
   > [能不能好好说话](https://lab.magiconch.com/nbnhhsh/)，常用网络用语缩写释义
 
   > 使用'sx', '缩写', 'zy', '转义', 'nhnhhsh'其中一个前缀加上需要转义的内容，群聊私聊都可用
 
-- restart.py(Server name : restart)
+- ping.py(没开关)
 
-  > 命令控制重启或更新HoshinoBot，@bot输入 重启或reboot 来重启 输入 更新或update 来更新，更新有冲突的话就只重启 
+  > 查看bot的连接是否还在
+
+- manage_group.py(没开关)
+
+  > 群管理，查看群列表和退群，具体使用看group -h
 
 - status_info.py(没开关)
 
   > 查看系统当前的存储、内存、CPU，具体使用看status -h
 
-- RandomImg.py(Server name : img)
+- RandomImg.py(Server name : RIMG)
 
-  > 随机发送指定目录下的随机一张图片，具体目录需要手动修改RandomImg.py文件
-
-- custom_chat.py(Server name : custom_chat)
-
-  > 一些自定义回复
+  > 随机发送指定目录下的随机一张图片，具体目录需要手动修改RandomImg.py文件(默认目录为根目录下的/res/img/目录
 
 - atall.py(Server name : atall)
 
