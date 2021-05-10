@@ -25,11 +25,16 @@ PS：所有功能均只在了windows上测试过(Linux自求多福.jpg
 ```
 
 # 动态添加、修改、删除RSS功能
+### RSS2
+使用基本和[ELF_RSS2](https://github.com/Quan666/ELF_RSS/wiki/%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B)差不多<br>
+配置文件在rss2\文件夹内的config.py，参数自行修改
+### RSS1
 移植自[ELF_RSS](https://github.com/Quan666/ELF_RSS)，改为组控，[具体使用说明](https://github.com/mengshouer/HoshinoBot-Plugins/wiki/RSS)查看右侧目录的RSS<br>
-将RSS文件夹直接复制到HoshinoBot的modules文件夹内<br>
-在 `config/__bot__.py`的模块列表里加入 `rss` (MODULES_ON里加上modules文件夹内的rss文件夹的名字)<br>
-配置文件在modules\rss\RSSHub文件夹内的__config__.py，参数自行修改<br>
+配置文件在rss\RSSHub文件夹内的__config__.py，参数自行修改<br>
 注意可能随时更新__config__.py添加配置(更新时得看一眼config有无改动
+### 启用方法
+1.将rss/rss2文件夹直接复制到HoshinoBot的modules文件夹内<br>
+2.在 `config/__bot__.py`的模块列表里加入 `rss/rss2` (MODULES_ON里加上modules文件夹内的rss/rss2文件夹的名字)来启用rss<br>
 
 # 自定义回复功能
 ### 使用方法(在群聊添加和修改需要@bot)：<br>
