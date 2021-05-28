@@ -46,7 +46,7 @@ PS:rss1和rss2数据文件不互通，需重新添加rss
 显示自定义回复列表：
 "/crlist [页数]" 可以使用addCR test|||123|||h添加时，在回复列表时的隐藏此项
 自定义回复数据文件：在你运行Bot的目录下，可以手动修改(建议去json格式化后修改)。<br>
-PS: custom_reply/__init__.py 内有配置可修改
+PS: `custom_reply/__init__.py` 内有配置可修改
 
 # Custom
 ### 里面插件大部分可使用HoshinoBot自带的插件启用禁用开关控制，不需要使用到的文件也可以自行删掉(<br>
