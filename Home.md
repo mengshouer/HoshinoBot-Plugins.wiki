@@ -28,7 +28,7 @@ PS：所有功能均只在了windows上测试过(Linux自求多福.jpg
 ### RSS2
 使用基本和[ELF_RSS2](https://github.com/Quan666/ELF_RSS/wiki/%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B)差不多<br>
 配置文件在rss2\文件夹内的config.py，参数自行修改
-### RSS1
+### RSS1(鸽置)
 移植自[ELF_RSS](https://github.com/Quan666/ELF_RSS)，改为组控，[具体使用说明](https://github.com/mengshouer/HoshinoBot-Plugins/wiki/RSS)查看右侧目录的RSS<br>
 配置文件在rss\RSSHub文件夹内的__config__.py，参数自行修改<br>
 注意可能随时更新__config__.py添加配置(更新时得看一眼config有无改动<br>
