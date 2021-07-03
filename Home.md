@@ -54,7 +54,7 @@ PS: `custom_reply/__init__.py` 内有配置可修改
 
   > 解析B站的小程序
 
-- nbnhhsh.py(没开关)
+- nbnhhsh.py(Server name : nbnhhsh)
 
   > [能不能好好说话](https://lab.magiconch.com/nbnhhsh/)，常用网络用语缩写释义
 
