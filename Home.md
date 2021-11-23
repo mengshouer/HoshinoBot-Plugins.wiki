@@ -79,3 +79,9 @@ PS: `custom_reply/__init__.py` 内有配置可修改
 - atall.py(Server name : atall)
 
   > 让群员使用bot来@全体成员，前提bot得有管理员(叫人用），只要前缀为"@全员"就触发，默认关闭
+
+- processing_request.py
+
+  > 处理其他人添加bot好友、邀请群，可设置自动同意群组
+
+
