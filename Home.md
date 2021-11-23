@@ -37,6 +37,8 @@ PS:rss1和rss2数据文件不互通，需重新添加rss
 1.将rss/rss2文件夹直接复制到HoshinoBot的modules文件夹内<br>
 2.在 `config/__bot__.py`的模块列表里加入 `rss/rss2` (MODULES_ON里加上modules文件夹内的rss/rss2文件夹的名字)来启用rss<br>
 
+PS. 如果需要使用DeepL翻译，需要pip安装依赖pip install git+https://github.com/ptrstn/deepl-translate langdetect
+
 # 自定义回复功能
 ### 使用方法(在群聊添加和修改需要@bot)：<br>
 添加自定义回复：<br>
