@@ -49,6 +49,7 @@ class RSS:
     max_length = 0
     API_ROOT = "http://127.0.0.1:5700"
 ```
+频道适配参考：https://github.com/nonebot/aiocqhttp/pull/62
 ### RSS1(归档)
 移植自[ELF_RSS](https://github.com/Quan666/ELF_RSS)，改为组控，[具体使用说明](https://github.com/mengshouer/HoshinoBot-Plugins/wiki/RSS)查看右侧目录的RSS<br>
 配置文件在rss\RSSHub文件夹内的__config__.py，参数自行修改<br>
