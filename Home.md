@@ -13,7 +13,7 @@ Welcome to the HoshinoBot-Plugins wiki!
       |        ├── util
       |        ├── modules
       |        |      ├── custom
-      |        |      ├── rss
+      |        |      ├── rss2
       |        |      ├── custom_reply
       |        |      └── ......   
       |        └── ......         
@@ -25,8 +25,31 @@ Welcome to the HoshinoBot-Plugins wiki!
 # 动态添加、修改、删除RSS功能
 ### RSS2
 使用基本和[ELF_RSS2](https://github.com/Quan666/ELF_RSS/blob/2.0/docs/2.0%20%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B.md)差不多<br>
-配置文件在rss2\文件夹内的config.py，参数自行修改
-### RSS1(鸽置)
+在nonebot配置文件中添加一个class RSS当做rss2的配置文件，否则默认读取config.py配置<br>
+将下列代码复制到nonebot配置文件中，具体参数作用看config.py文件
+```
+class RSS:
+    rss_proxy = "127.0.0.1:7890"
+    rsshub = "https://rsshub.app"
+    rsshub_backup = []
+    guild_superusers = []
+    limit = 500
+    zip_size = 2 * 1024
+    gif_zip_size = 6 * 1024
+    blockquote = False
+    black_word = []
+    baiduid = ""
+    baidukey = ""
+    is_open_auto_down_torrent = False
+    qb_web_url = "http://127.0.0.1:8081"
+    qb_down_path = ""
+    down_status_msg_group = []
+    down_status_msg_date = 30
+    db_cache_expire = 30
+    max_length = 0
+    API_ROOT = "http://127.0.0.1:5700"
+```
+### RSS1(归档)
 移植自[ELF_RSS](https://github.com/Quan666/ELF_RSS)，改为组控，[具体使用说明](https://github.com/mengshouer/HoshinoBot-Plugins/wiki/RSS)查看右侧目录的RSS<br>
 配置文件在rss\RSSHub文件夹内的__config__.py，参数自行修改<br>
 注意可能随时更新__config__.py添加配置(更新时得看一眼config有无改动<br>
