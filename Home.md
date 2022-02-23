@@ -50,16 +50,6 @@ class RSS:
     API_ROOT = "http://127.0.0.1:5700"
 ```
 频道适配参考：https://github.com/nonebot/aiocqhttp/pull/62
-### RSS1(归档)
-移植自[ELF_RSS](https://github.com/Quan666/ELF_RSS)，改为组控，[具体使用说明](https://github.com/mengshouer/HoshinoBot-Plugins/wiki/RSS)查看右侧目录的RSS<br>
-配置文件在rss\RSSHub文件夹内的__config__.py，参数自行修改<br>
-注意可能随时更新__config__.py添加配置(更新时得看一眼config有无改动<br>
-PS:rss1和rss2数据文件不互通，需重新添加rss
-### 启用方法
-1.将rss/rss2文件夹直接复制到HoshinoBot的modules文件夹内<br>
-2.在 `config/__bot__.py`的模块列表里加入 `rss/rss2` (MODULES_ON里加上modules文件夹内的rss/rss2文件夹的名字)来启用rss<br>
-
-PS. 如果需要使用DeepL翻译，需要pip安装依赖pip install git+https://github.com/ptrstn/deepl-translate langdetect
 
 # 自定义回复功能
 ### 使用方法(在群聊添加和修改需要@bot)：<br>
