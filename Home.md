@@ -86,10 +86,6 @@ PS: `custom_reply/__init__.py` 内有配置可修改
 
   > 查看系统当前的存储、内存、CPU，具体使用看status -h
 
-- RandomImg.py(Server name : RIMG)
-
-  > 随机发送指定目录下的随机一张图片，具体目录需要手动修改RandomImg.py文件(默认目录为根目录下的/res/img/目录
-
 - atall.py(Server name : atall)
 
   > 让群员使用bot来@全体成员，前提bot得有管理员(叫人用），只要前缀为"@全员"就触发，默认关闭
