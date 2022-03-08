@@ -25,7 +25,7 @@ Welcome to the HoshinoBot-Plugins wiki!
 # 动态添加、修改、删除RSS功能
 ### RSS2
 使用基本和[ELF_RSS2](https://github.com/Quan666/ELF_RSS/blob/2.0/docs/2.0%20%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B.md)差不多<br>
-在HoshinoBot根目录中添加文件".env"当做配置文件(写死了.env不取.env.dev)，否则读取默认配置<br>
+在HoshinoBot根目录(运行run.py的地方)中添加文件".env"当做配置文件(写死了.env不取.env.dev)，否则读取默认配置<br>
 .env文件参考[ELF_RSS2的.env.dev](https://github.com/Quan666/ELF_RSS/blob/2.0/.env.dev)机器人配置用不上，写了也不报错，可以直接全部复制粘贴<br>
 频道适配参考：https://github.com/nonebot/aiocqhttp/pull/62
 
