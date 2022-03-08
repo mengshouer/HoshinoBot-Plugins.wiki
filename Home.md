@@ -25,30 +25,8 @@ Welcome to the HoshinoBot-Plugins wiki!
 # 动态添加、修改、删除RSS功能
 ### RSS2
 使用基本和[ELF_RSS2](https://github.com/Quan666/ELF_RSS/blob/2.0/docs/2.0%20%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B.md)差不多<br>
-在nonebot配置文件中添加一个class RSS当做rss2的配置文件，否则默认读取config.py配置<br>
-将下列代码复制到nonebot配置文件中，hoshinobot就复制在__bot__.py里，具体参数作用看config.py文件
-```
-class RSS:
-    rss_proxy = "127.0.0.1:7890"
-    rsshub = "https://rsshub.app"
-    rsshub_backup = []
-    guild_superusers = []
-    limit = 500
-    zip_size = 2 * 1024
-    gif_zip_size = 6 * 1024
-    blockquote = False
-    black_word = []
-    baiduid = ""
-    baidukey = ""
-    is_open_auto_down_torrent = False
-    qb_web_url = "http://127.0.0.1:8081"
-    qb_down_path = ""
-    down_status_msg_group = []
-    down_status_msg_date = 30
-    db_cache_expire = 30
-    max_length = 0
-    API_ROOT = "http://127.0.0.1:5700"
-```
+在HoshinoBot根目录中添加文件".env"当做配置文件(写死了.env不取.env.dev)，否则读取默认配置<br>
+.env文件参考[ELF_RSS2的.env.dev](https://github.com/Quan666/ELF_RSS/blob/2.0/.env.dev)机器人配置用不上，写了也不报错，可以直接全部复制粘贴<br>
 频道适配参考：https://github.com/nonebot/aiocqhttp/pull/62
 
 # 自定义回复功能
