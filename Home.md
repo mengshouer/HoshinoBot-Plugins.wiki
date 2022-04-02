@@ -44,7 +44,10 @@ PS: `custom_reply/__init__.py` 内有配置可修改
 ### 里面插件大部分可使用HoshinoBot自带的插件启用禁用开关控制，不需要使用到的文件也可以自行删掉(<br>
 - analysis_bilibili.py(Server name : analysis_bilibili)
 
-  > 解析B站各种链接，在机器人配置文件加入额外配置项(可选)：analysis_blacklist = [123456789] # 不解析里面填写的QQ号发的链接 List[int]
+  > 解析B站各种链接<br>在机器人配置文件加入额外配置项(可选)：
+  ```
+  analysis_blacklist = [123456789] # 不解析里面填写的QQ号发的链接 List[int]
+  ```
 
 - nbnhhsh.py(Server name : nbnhhsh)
 
